@@ -1,0 +1,9 @@
+/build/
+/out/
+/dist/
+/.vs/
+CMakeUserPresets.json
+boo-moon-door-profile.txt*
+*.user
+.DS_Store
+__pycache__/
